@@ -1,0 +1,9 @@
+{
+  "name": "portfolio-safril",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Modern portfolio with GitHub integration",
+  "scripts": {
+    "check:js": "node --check assets/js/main.js && node --check assets/js/animations.js && node --check assets/js/github-projects.js"
+  }
+}

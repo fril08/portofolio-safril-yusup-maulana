@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio Safril - Full Stack Web Developer">
+    <title>Safril | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a class="nav-logo" href="#home">
+                <i class="fas fa-code"></i>
+                <span>Safril</span>
+            </a>
+            <div style="display: flex; gap: 1rem; align-items: center;">
+                <label class="theme-toggle">
+                    <input type="checkbox" id="themeToggle" aria-label="Toggle dark/light theme">
+                    <span class="toggle-icon">🌙</span>
+                </label>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">Tentang</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Project</a></li>
+                <li><a href="#cv" class="nav-link">CV</a></li>
+                <li><a href="#contact" class="nav-link">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text reveal">
+                <p class="hero-kicker">Available for freelance</p>
+                <h1 class="hero-title">Halo, saya <span class="gradient-text">Safril</span></h1>
+                <p class="hero-subtitle">Full Stack Web Developer</p>
+                <p class="hero-description">Saya fokus membuat website modern yang cepat, responsive, dan enak dipakai dari mobile sampai desktop.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">Lihat Project</a>
+                    <a href="https://github.com/fril08" target="_blank" rel="noreferrer" class="btn btn-secondary">GitHub Saya</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/fril08" target="_blank" rel="noreferrer" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com" target="_blank" rel="noreferrer" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:your.email@gmail.com" class="social-link" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="hero-visual reveal">
+                <div class="hero-photo-frame">
+                    <img src="assets/images/PasPoto.jpeg" alt="Safril's Profile" class="hero-photo">
+                </div>
+                <div class="orb orb-1"></div>
+                <div class="orb orb-2"></div>
+                <div class="orb orb-3"></div>
+            </div>
+        </div>
+        <a class="scroll-indicator" href="#about" aria-label="Scroll ke bawah">
+            <span></span><span></span><span></span>
+        </a>
+    </header>
+
+    <section class="about section" id="about">
+        <div class="container">
+            <h2 class="section-title reveal">Tentang Saya</h2>
+            <div class="about-content">
+                <div class="about-text reveal">
+                    <p>Saya developer yang suka membangun produk digital dari konsep sampai production. Saya terbiasa mengerjakan frontend interaktif, backend API, dan integrasi database.</p>
+                    <p>Portfolio ini terhubung langsung ke GitHub, jadi project yang tampil akan selalu update otomatis dari akun <strong>fril08</strong>.</p>
+                    <div class="profile-photo">
+                        <img src="assets/images/Poto2.jpeg" alt="Safril" class="profile-img">
+                    </div>
+                </div>
+                <div class="stats reveal" id="githubQuickStats">
+                    <article class="stat-card">
+                        <h3 id="statRepos">--</h3>
+                        <p>Total Repositories</p>
+                    </article>
+                    <article class="stat-card">
+                        <h3 id="statStars">--</h3>
+                        <p>Total Stars</p>
+                    </article>
+                    <article class="stat-card">
+                        <h3 id="statUpdated">--</h3>
+                        <p>Last Update</p>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="skills section" id="skills">
+        <div class="container">
+            <h2 class="section-title reveal">Skills & Tech Stack</h2>
+            
+            <div class="tech-stack reveal">
+                <!-- Languages -->
+                <div class="tech-category">
+                    <h3 class="category-title">LANGUAGES</h3>
+                    <div class="tech-grid">
+                        <div class="tech-item" data-tech="JavaScript" data-desc="Modern JS ES6+ with async/await">
+                            <i class="fab fa-js-square"></i>
+                            <span class="tech-label">JavaScript</span>
+                        </div>
+                        <div class="tech-item" data-tech="TypeScript" data-desc="Static typing for scalable projects">
+                            <i class="fab fa-js"></i>
+                            <span class="tech-label">TypeScript</span>
+                        </div>
+                        <div class="tech-item" data-tech="PHP" data-desc="Server-side backend scripting">
+                            <i class="fab fa-php"></i>
+                            <span class="tech-label">PHP</span>
+                        </div>
+                        <div class="tech-item" data-tech="Python" data-desc="Data science & automation">
+                            <i class="fab fa-python"></i>
+                            <span class="tech-label">Python</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Frontend -->
+                <div class="tech-category">
+                    <h3 class="category-title">FRONTEND</h3>
+                    <div class="tech-grid">
+                        <div class="tech-item" data-tech="React" data-desc="UI library for interactive apps">
+                            <i class="fab fa-react"></i>
+                            <span class="tech-label">React</span>
+                        </div>
+                        <div class="tech-item" data-tech="Vue" data-desc="Progressive JS framework">
+                            <i class="fab fa-vuejs"></i>
+                            <span class="tech-label">Vue</span>
+                        </div>
+                        <div class="tech-item" data-tech="Tailwind" data-desc="Utility-first CSS framework">
+                            <span class="tech-logo">TW</span>
+                            <span class="tech-label">Tailwind</span>
+                        </div>
+                        <div class="tech-item" data-tech="Bootstrap" data-desc="Responsive design framework">
+                            <i class="fab fa-bootstrap"></i>
+                            <span class="tech-label">Bootstrap</span>
+                        </div>
+                        <div class="tech-item" data-tech="HTML5" data-desc="Semantic markup">
+                            <i class="fab fa-html5"></i>
+                            <span class="tech-label">HTML5</span>
+                        </div>
+                        <div class="tech-item" data-tech="CSS3" data-desc="Modern styling & animations">
+                            <i class="fab fa-css3-alt"></i>
+                            <span class="tech-label">CSS3</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend -->
+                <div class="tech-category">
+                    <h3 class="category-title">BACKEND</h3>
+                    <div class="tech-grid">
+                        <div class="tech-item" data-tech="Node.js" data-desc="JavaScript runtime server">
+                            <i class="fab fa-node-js"></i>
+                            <span class="tech-label">Node.js</span>
+                        </div>
+                        <div class="tech-item" data-tech="Express" data-desc="Fast web application framework">
+                            <span class="tech-logo">EX</span>
+                            <span class="tech-label">Express</span>
+                        </div>
+                        <div class="tech-item" data-tech="Laravel" data-desc="PHP framework for web apps">
+                            <span class="tech-logo">L</span>
+                            <span class="tech-label">Laravel</span>
+                        </div>
+                        <div class="tech-item" data-tech="Firebase" data-desc="Backend as a service platform">
+                            <span class="tech-logo">FB</span>
+                            <span class="tech-label">Firebase</span>
+                        </div>
+                        <div class="tech-item" data-tech="MySQL" data-desc="Relational database">
+                            <span class="tech-logo">SQL</span>
+                            <span class="tech-label">MySQL</span>
+                        </div>
+                        <div class="tech-item" data-tech="MongoDB" data-desc="NoSQL document database">
+                            <span class="tech-logo">MG</span>
+                            <span class="tech-label">MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools -->
+                <div class="tech-category">
+                    <h3 class="category-title">TOOLS</h3>
+                    <div class="tech-grid">
+                        <div class="tech-item" data-tech="Git" data-desc="Version control system">
+                            <i class="fab fa-git-alt"></i>
+                            <span class="tech-label">Git</span>
+                        </div>
+                        <div class="tech-item" data-tech="GitHub" data-desc="Git repository hosting">
+                            <i class="fab fa-github"></i>
+                            <span class="tech-label">GitHub</span>
+                        </div>
+                        <div class="tech-item" data-tech="Docker" data-desc="Container platform">
+                            <i class="fab fa-docker"></i>
+                            <span class="tech-label">Docker</span>
+                        </div>
+                        <div class="tech-item" data-tech="Figma" data-desc="Design & prototyping tool">
+                            <span class="tech-logo">FG</span>
+                            <span class="tech-label">Figma</span>
+                        </div>
+                        <div class="tech-item" data-tech="VS Code" data-desc="Code editor">
+                            <span class="tech-logo">VS</span>
+                            <span class="tech-label">VS Code</span>
+                        </div>
+                        <div class="tech-item" data-tech="Postman" data-desc="API testing tool">
+                            <span class="tech-logo">PM</span>
+                            <span class="tech-label">Postman</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tooltip -->
+            <div class="tech-tooltip" id="techTooltip" style="display: none;">
+                <span class="tooltip-name"></span>
+                <span class="tooltip-desc"></span>
+            </div>
+        </div>
+    </section>
+
+    <section class="projects section" id="projects">
+        <div class="container">
+            <h2 class="section-title reveal">Project dari GitHub</h2>
+            <p class="section-subtitle reveal">Project terbaru otomatis dari akun GitHub <strong>@fril08</strong></p>
+
+            <div class="language-panel reveal">
+                <h3>Bahasa Pemrograman yang Sering Dipakai</h3>
+                <div class="language-list" id="languageList">
+                    <p class="loading-text">Mengambil data bahasa dari GitHub...</p>
+                </div>
+            </div>
+
+            <div class="projects-grid" id="projectsContainer">
+                <p class="loading-text">Mengambil repository terbaru...</p>
+            </div>
+
+            <div class="view-more reveal">
+                <a href="https://github.com/fril08?tab=repositories" target="_blank" rel="noreferrer" class="btn btn-primary">Lihat Semua Repository</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact section" id="contact">
+        <div class="container">
+            <h2 class="section-title reveal">Kontak</h2>
+            <div class="contact-content">
+                <div class="contact-info reveal">
+                    <article class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>your.email@gmail.com</p>
+                        </div>
+                    </article>
+                    <article class="info-item">
+                        <i class="fab fa-github"></i>
+                        <div>
+                            <h4>GitHub</h4>
+                            <p>github.com/fril08</p>
+                        </div>
+                    </article>
+                    <article class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Lokasi</h4>
+                            <p>Indonesia</p>
+                        </div>
+                    </article>
+                    <article class="info-item">
+                        <a href="https://www.instagram.com/fril08_?igsh=MXRjZmdjYmYzODY0cQ%3D%3D&utm_source=qrig" target="_blank" rel="noreferrer" style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 1rem;">
+                            <i class="fab fa-instagram"></i>
+                            <div>
+                                <h4>Instagram</h4>
+                                <p>@fril08_</p>
+                            </div>
+                        </a>
+                    </article>
+                    <article class="info-item">
+                        <a href="https://wa.me/62XXXXXXXXXX" target="_blank" rel="noreferrer" style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 1rem;" id="waLink">
+                            <i class="fab fa-whatsapp"></i>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <p id="waNumber">+62 XXX XXX XXXX</p>
+                            </div>
+                        </a>
+                    </article>
+                </div>
+
+                <form class="contact-form reveal" id="contactForm">
+                    <input type="text" placeholder="Nama" required>
+                    <input type="email" placeholder="Email" required>
+                    <textarea rows="5" placeholder="Pesan" required></textarea>
+                    <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="cv-section" id="cv">
+        <div class="container">
+            <h2 class="section-title reveal">CV / Resume</h2>
+            <div class="cv-container reveal">
+                <div class="cv-card">
+                    <div class="cv-icon">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                    <h3>CV_Safril Yusup Maulana</h3>
+                    <p>Dokumen CV lengkap dengan pengalaman, skill, dan project yang sudah dikerjakan.</p>
+                    <div class="cv-actions">
+                        <a href="assets/cv/CV_Safril Yusup Maulana.pdf" class="btn btn-primary" download>
+                            <i class="fas fa-download"></i> Download CV
+                        </a>
+                        <a href="https://drive.google.com/drive/folders/1N1nhMoJBdaW-YCLGdD1FfDNbyO6RqOtu?usp=sharing" class="btn btn-secondary" target="_blank" rel="noreferrer">
+                            <i class="fas fa-folder-open"></i> Lihat di Drive
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 Safril. Built with love and JavaScript.</p>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#projects">Project</a>
+                <a href="https://github.com/fril08" target="_blank" rel="noreferrer">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/animations.js"></script>
+    <script src="assets/js/github-projects.js"></script>
+</body>
+</html>
