@@ -9,7 +9,7 @@
     const html = document.documentElement;
 
     // WhatsApp configuration - UPDATE WITH YOUR NUMBER
-    const whatsappNumber = '62xxxxxxxxxx'; // Replace xx with your number (without +)
+    const whatsappNumber = '6281563697423'; // Replace xx with your number (without +)
     const whatsappMessage = 'Halo, saya tertarik untuk berkolaborasi!';
     
     const initWhatsApp = () => {

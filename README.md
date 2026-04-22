@@ -43,3 +43,16 @@ Lalu buka: `http://localhost:5500`
 ## Catatan
 - GitHub API punya rate limit untuk request tanpa token.
 - Jika rate limit habis, portfolio tetap menampilkan fallback card dan link ke GitHub.
+
+## 📞 Contact & Links
+
+- 📧 Email: [safrilyusupmaulana27@gmail.com](mailto:safrilyusupmaulana27@gmail.com)
+- 🐙 GitHub: [@fril08](https://github.com/fril08)
+- 💼 LinkedIn: [Safril Yusup Maulana](https://www.linkedin.com/in/safril-yusup-maulana-456197280/)
+- 📸 Instagram: [@fril08_](https://instagram.com/fril08_)
+- 💬 WhatsApp: [+62 815 6369 7423](https://wa.me/6281563697423)
+
+---
+
+**Last Updated**: April 22, 2026  
+**Author**: Safril Yusup Maulana
